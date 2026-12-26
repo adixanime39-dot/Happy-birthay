@@ -43,7 +43,6 @@
 <body>
 
 <div class="photo-container">
-  <!-- <a href="https://ibb.co/MkRJHZSH"><img src="https://i.ibb.co/604qSrwS/IMG-20251223-WA0048.jpg" alt="IMG-20251223-WA0048" border="0"></a> -->
   <img src="https://ibb.co/VYTCwCJw" alt="Birthday Boy">
 </div>
 
